@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "dependencies": {
+    "lucide-react": "^1.96.0"
+  }
+}
